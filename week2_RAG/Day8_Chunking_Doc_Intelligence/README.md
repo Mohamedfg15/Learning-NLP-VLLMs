@@ -67,13 +67,16 @@ Each chunk contains:
 - Chunking strategy
 - Table information
 
-## 8. Retrieval Evaluation
+## 8. Retrieval Evaluation(Preliminary Baseline)
+A quick sample evaluation was run on the `docling_hybrid` strategy across 12 financial QA items (tables, text, numerical, and conceptual questions) using Top-K retrieval logs:
 
-Evaluation is performed separately using:
+- **Hit@3:** 12/12 (100%)
+- **Hit@5:** 12/12 (100%)
+- **MRR:** ~0.958 (11 questions at rank 1, Q009 at rank 2)
+- **Qualitative check (Q001–Q005):** Relevant table and prose chunks were retrieved at rank 1 (e.g., `page_118__page_118_chunk_0003` for pro-forma revenue/net income, `page_18__page_18_chunk_0002` for fuel sensitivity).
 
-- Hit@3
-- Hit@5
-- Manual Context Review
+*Note:* End-to-end answer accuracy, reranking, and full RAGAS metrics, where the complete pipeline will be evaluated.
+
 
 
 ## 10. Limitations
