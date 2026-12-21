@@ -79,7 +79,7 @@ A quick sample evaluation was run on the `docling_hybrid` strategy across 12 fin
 
 
 
-## 10. Limitations
+## 9. Limitations
 
 - Page metadata availability differs by strategy.
 - Large tables may require specialized splitting.
