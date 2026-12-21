@@ -75,10 +75,6 @@ Evaluation is performed separately using:
 - Hit@5
 - Manual Context Review
 
-## 9. Experimental Results
-
-Add the actual results from
-chunking_strategy_comparison.csv.
 
 ## 10. Limitations
 
