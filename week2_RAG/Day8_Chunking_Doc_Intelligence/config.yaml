@@ -1,0 +1,75 @@
+
+# =========================================
+# Paths
+# =========================================
+
+paths:
+  input_dir: "data/raw_pdfs"
+  parsed_dir: "data/parsed"
+  chunks_dir: "outputs/chunks"
+  chroma_dir: "vector_db/chroma_db"
+
+
+# =========================================
+# Document Parsing
+# =========================================
+
+parsing:
+  export_markdown: true
+  export_json: true
+
+
+# =========================================
+# Chunking
+# =========================================
+
+chunking:
+  strategy: "document_aware"
+
+  fixed:
+    chunk_size: 2000
+    overlap: 200
+
+  recursive:
+    chunk_size: 1500
+    overlap: 150
+
+  semantic:
+    model_name: "sentence-transformers/all-MiniLM-L6-v2"
+    similarity_threshold: 0.75
+    max_sentences: 10
+
+  document_aware:
+    embedding_tokenizer: "sentence-transformers/all-MiniLM-L6-v2"
+    max_tokens: 256
+    merge_peers: true
+    repeat_table_header: true
+
+
+# =========================================
+# Embedding
+# =========================================
+
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 32
+  normalize_embeddings: true
+
+
+# =========================================
+# ChromaDB
+# =========================================
+
+vector_store:
+  collection_name: "financial_documents"
+  distance_metric: "cosine"
+  batch_size: 64
+  rebuild: true
+
+
+# =========================================
+# Retrieval
+# =========================================
+
+retrieval:
+  top_k: 5

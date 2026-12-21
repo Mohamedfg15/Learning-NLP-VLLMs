@@ -1,0 +1,9 @@
+
+docling
+chromadb
+sentence-transformers
+transformers
+langchain-text-splitters
+PyYAML
+pandas
+tqdm

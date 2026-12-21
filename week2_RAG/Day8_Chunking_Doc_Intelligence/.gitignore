@@ -1,0 +1,39 @@
+# Virtual environments
+chunking/
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter / Colab checkpoints & model weights
+.ipynb_checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Vector DB, parsed outputs & raw PDFs
+chroma_db/
+vector_db/
+data/raw_pdfs/
+data/parsed/
+outputs/
+*.pdf
+
+# Secrets & local configs
+.env
+*.local.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
